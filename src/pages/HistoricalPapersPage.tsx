@@ -265,6 +265,14 @@ const historicalEras: HistoricalEra[] = [
         url: 'https://doi.org/10.1214/10-STS347',
         note: 'Made the modern bridge explicit by relating test martingales to Bayes factors, p-values, and sequential measures of evidence.',
       },
+      {
+        year: 2011,
+        title: 'Asymptotically optimal data analysis for rejecting local realism',
+        authors: 'Yanbao Zhang, Scott Glancy, and Emanuel Knill',
+        venue: 'Physical Review A',
+        url: 'https://doi.org/10.1103/PhysRevA.84.062118',
+        note: 'Used products of adaptively chosen evidence ratios to test local realism, with validity despite dependence on earlier measurement outcomes. Peter Grünwald suggested this as an independent development of e-values in quantum physics.',
+      },
     ],
   },
 ];

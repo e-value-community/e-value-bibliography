@@ -1,0 +1,36 @@
+title: Anytime-valid inference for time series via self-normalization
+authors: Tim Kutta, Xiaofeng Shao
+year: 2026
+arxiv: '2611.26536'
+abstract: >-
+  We develop a self-normalized approach to constructing asymptotic confidence sequences for a
+  broad class of parameters of stationary time series under weak dependence. Our theory covers
+  nonlinear marginal parameters, including quantiles, expectiles and expected shortfall, as
+  well as autoregressive coefficients. To the best of our knowledge, this is the first use of
+  self-normalization to construct asymptotic confidence sequences for time series. A key
+  advantage is that the construction avoids direct estimation of the long-run variance, which
+  can be particularly challenging for nonlinear parameters under serial dependence. Following
+  an initial burn-in period of length $m$, confidence intervals are released sequentially, with
+  simultaneous coverage over all subsequent times converging to $1-\alpha$ as $m\to\infty$. We
+  propose two sequential self-normalizers with complementary statistical and computational
+  advantages. The forward construction uses only the history of sequential parameter estimates,
+  leading to minimal computational overhead. The three-block construction typically yields
+  narrower confidence sequences and is compatible with the optimal
+  law-of-the-iterated-logarithm width rate. Together, these constructions extend the benefits
+  of self-normalization to sequential inference under dependence. We investigate their
+  finite-sample performance through simulations and illustrate their use in Markov chain Monte
+  Carlo output analysis in the supplementary appendix.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.26536v1
+labels:
+  - theory
+  - methodology
+  - confidence sequences
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.26536v1
+    arxiv: '2611.26536'
+first_date: '2026-11-19'
+database_added: '2026-11-21'
+database_updated: '2026-11-21'
