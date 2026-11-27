@@ -271,7 +271,7 @@ const historicalEras: HistoricalEra[] = [
         authors: 'Yanbao Zhang, Scott Glancy, and Emanuel Knill',
         venue: 'Physical Review A',
         url: 'https://doi.org/10.1103/PhysRevA.84.062118',
-        note: 'Used products of adaptively chosen evidence ratios to test local realism, with validity despite dependence on earlier measurement outcomes. Peter Grünwald suggested this as an independent development of e-values in quantum physics.',
+        note: 'Independently developed e-values in quantum physics using products of adaptively chosen evidence ratios to test local realism, with validity despite dependence on earlier measurement outcomes.',
       },
     ],
   },
