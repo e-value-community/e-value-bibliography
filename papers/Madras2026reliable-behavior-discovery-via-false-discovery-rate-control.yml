@@ -1,0 +1,33 @@
+title: Reliable Behavior Discovery via False Discovery Rate Control
+authors: David Madras, Zi Wang, Marco Andreetto, Ken Burke, Caroline Pantofaru, Utsav Prabhu
+year: 2026
+arxiv: '2611.27104'
+abstract: >-
+  Reliable methods for discovering behavior patterns in large generative models are
+  increasingly essential as models become both more complex and capable. We formalize
+  behavior discovery as a problem class of interest and highlight the task of controlling
+  false discovery rate (FDR) as crucial for guaranteeing reliability in behavior discovery.
+  Building upon the multiple hypothesis testing literature, we propose DISCO (Discovery
+  through Iterative Search with COarsened $e$-processes), a method which provably controls
+  FDR in behavior discovery under mild conditions. DISCO improves power over previous
+  related eBH-based approaches by allowing for adaptivity to a data-dependent number of
+  hypotheses to be tested. We demonstrate empirically that DISCO controls FDR with higher
+  power than comparable approaches on both synthetic data and a novel empirical evaluation
+  of FDR-controlling methods in settings where large generative models act as both discovery
+  engines and targets. Code is available at https://github.com/google-deepmind/disco .
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.27104v1
+labels:
+  - methodology
+  - applications
+  - e-values
+  - e-processes
+  - multiple testing
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.27104v1
+    arxiv: '2611.27104'
+first_date: '2026-11-20'
+database_added: '2026-11-27'
+database_updated: '2026-11-27'

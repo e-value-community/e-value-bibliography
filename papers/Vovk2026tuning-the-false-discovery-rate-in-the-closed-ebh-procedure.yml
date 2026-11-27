@@ -1,0 +1,33 @@
+title: Tuning the false discovery rate in the closed eBH procedure
+authors: Vladimir Vovk
+year: 2026
+arxiv: '2611.28708'
+abstract: >-
+  The closed eBH procedure controls the false discovery rate under arbitrary dependence
+  between the input e-values. It takes the target false discovery rate $\alpha$ as its input
+  and outputs a rejection set $R$, the usual goal being to maximize its size
+  $\left|R\right|$. This note discusses a modification of the closed eBH procedure that
+  allows choosing the target false discovery rate post hoc: the rejection set and its level
+  $\alpha$ can be chosen after seeing the data, and the expected ratio of the false
+  discovery proportion to $\alpha$ is at most 1. We adapt Vovk and Wang's (2023) algorithm
+  for computing discovery e-matrices to computing, in quadratic time, the frontier of
+  achievable combinations $(\left|R\right|,\alpha)$ of the size of a rejection set $R$ and
+  its level $\alpha$. The frontier allows us to compute an optimal rejection set in view of
+  a given utility function $F$, $F(\left|R\right|,\alpha)\to\max$, striking a balance
+  between the goals of reducing $\alpha$ and increasing $\left|R\right|$.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.28708v1
+labels:
+  - theory
+  - methodology
+  - e-values
+  - multiple testing
+  - post-hoc inference
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.28708v1
+    arxiv: '2611.28708'
+first_date: '2026-11-21'
+database_added: '2026-11-27'
+database_updated: '2026-11-27'

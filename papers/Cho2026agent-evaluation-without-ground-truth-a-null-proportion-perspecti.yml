@@ -1,0 +1,36 @@
+title: 'Agent Evaluation Without Ground Truth: A Null Proportion Perspective'
+authors: Brian M. Cho, Michael Lindon, Nathan Kallus
+year: 2026
+arxiv: '2611.31539'
+abstract: >-
+  The correctness of actions taken by agents is typically evaluated against known,
+  externally verified ground truth labels, such as whether a proof is correct or whether
+  code compiles and passes unit tests. However, as coding and science agents are entrusted
+  with more end-to-end autonomy -- proposing interventions, running experiments, and
+  deciding what to deploy and investigate next -- whether an agent's actions genuinely
+  improve an outcome must be inferred from noisy, often inconclusive experiments. To
+  evaluate agents in this setting, we define agent quality as a weighted sum of correct
+  decisions along its trajectory, using sequences of $e$-values as statistical evidence
+  regarding correctness in place of ground-truth labels. Our framework accommodates
+  arbitrarily dependent decisions, data-dependent trajectory termination, dynamically
+  generated hypotheses, and quality measures defined after the trajectory concludes. We
+  construct upper and lower bound estimators and confidence sets for agent quality with
+  statistical guarantees that hold uniformly over agent trajectory distributions and
+  establish instance-wise sharpness of our estimator class. We demonstrate our methods with
+  a case study comparing the success of Claude Opus and Claude Haiku in improving the
+  runtime of an open-source Python package.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.31539v1
+labels:
+  - methodology
+  - applications
+  - e-values
+  - post-hoc inference
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.31539v1
+    arxiv: '2611.31539'
+first_date: '2026-11-23'
+database_added: '2026-11-27'
+database_updated: '2026-11-27'

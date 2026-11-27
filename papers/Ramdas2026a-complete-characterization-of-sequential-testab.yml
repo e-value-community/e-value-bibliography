@@ -1,33 +1,45 @@
-title: A complete characterization of sequential testability and change detectability in i.i.d. models
+title: >-
+  A complete characterization of sequential testability and change detectability in i.i.d.
+  models
 authors: Aaditya Ramdas
 year: 2026
 arxiv: '2609.05752'
 abstract: >-
-  We give a necessary and sufficient condition for the existence of power-one sequential tests in
-  an i.i.d. composite testing problem. A level-\(α\) test with power one against every alternative
-  exists if and only if the alternatives are separated from the null by a countable family of
-  finite-block events. We provide other equivalent conditions using randomized fixed-sample tests,
-  bounded finite-block scores, e-processes, reduced-filtration test supermartingales, and a
-  countable cover whose finite-block weak-$*$ closed convex hulls are positively separated in
-  total variation. As a bonus, the constructive proof yields tests have pointwise expected sample
-  size \(O_Q(\log(1/α))\). Exactly the same conditions also characterize i.i.d.\ change
-  detectability under optional-horizon average-run-length control: for every \(η>0\), they are
-  equivalent to an alarm family \((T_γ)_{γ\ge1}\) satisfying \(\Prob_{P^\infty}(T_γ\leσ)\le
-  \E_{P^\infty}σ/γ\) for every null law and every stopping time \(σ\). In fact, when these
-  conditions hold, we can construct a single e-detector such that every null-law average run
-  length lies between \(γ\) and \((1+η)γ+1\), and having robust Lorden delay \(O_Q(\logγ)\).
+  We give qualitative and quantitative necessary and sufficient conditions for sequential
+  testing and change detection in an i.i.d. composite problem. A level-\(\alpha\) test with
+  power one against every alternative exists if and only if the alternatives are separated
+  from the null by a countable family of finite-block events. Equivalent conditions use
+  randomized tests, bounded scores, e-processes, reduced-filtration test supermartingales,
+  and a countable cover with positive finite-block weak-$*$ convex-hull separation. The
+  construction gives pointwise expected sample size \(O_Q(\log(1/\alpha))\). Quantitatively,
+  one e-process attains the intrinsic pointwise growth rate \(\Gamma(Q)\) at every
+  alternative if and only if a countable family of bounded block bets recovers these rates.
+  The same condition characterizes simultaneous attainment of the sharp expected-sample-size
+  coefficient \(1/\Gamma(Q)\); arbitrary attainable lower rate profiles admit an analogous
+  characterization. Total-variation separability of the alternatives suffices for recovery.
+  Weak lower semicontinuity of the KL projection, in particular weak compactness of the
+  null, also identifies \(\Gamma(Q)\) with \(\inf_{P\in\mathcal P}\mathrm{KL}(Q\|P)\). The
+  qualitative and quantitative conditions also characterize change detectability under
+  fixed-time false-alarm bounds \(\Prob_{P^\infty}(T_\gamma\le n)\le n/\gamma\), together
+  with ordinary ARL control. Whenever countable rate recovery holds, for any \(\eta>0\) one
+  calibrated e-detector has robust Lorden delay asymptotic to \((\log\gamma)/\Gamma(Q)\) at
+  finite positive rates, while satisfying the stronger optional-horizon inequality and
+  placing every null ARL in \([\gamma,(1+\eta)\gamma+1]\). Examples exhibit a strict cost of
+  simultaneous optimality and show that ordinary ARL alone supports neither
+  characterization, even with finite, tightly calibrated null means.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2609.05752
+abstract_source: https://arxiv.org/abs/2609.05752v2
 labels:
-- methodology
-- theory
-- e-values
-- e-processes
-- probability theory
+  - theory
+  - methodology
+  - e-values
+  - e-processes
+  - e-detectors
+  - probability theory
 publications:
-- name: arXiv
-  year: 2026
-  url: https://arxiv.org/abs/2609.05752
-  arxiv: '2609.05752'
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2609.05752v2
+    arxiv: '2609.05752'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-11-27'
