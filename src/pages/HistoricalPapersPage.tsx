@@ -64,7 +64,7 @@ const historicalEras: HistoricalEra[] = [
   },
   {
     title: 'Growth-optimal betting',
-    period: '1956–1998',
+    period: '1956–2010',
     introduction:
       'A parallel line treated wealth growth itself as the objective. Kelly, Breiman, and Cover supplied ideas that later became central to designing powerful betting tests.',
     papers: [
@@ -123,6 +123,22 @@ const historicalEras: HistoricalEra[] = [
         venue: 'Mathematics of Operations Research',
         url: 'https://doi.org/10.1287/moor.23.4.960',
         note: 'Derived an exact minimax strategy for competing with the best constant rebalanced portfolio in hindsight, linking pathwise wealth guarantees with universal betting and online learning.',
+      },
+      {
+        year: 1999,
+        title: 'Estimation of Mixture Models',
+        authors: 'Qiang (Jonathan) Li',
+        venue: 'Yale University dissertation',
+        url: 'http://www.stat.yale.edu/~arb4/students_files/JonathanLiThesis.pdf',
+        note: 'Characterized reverse information projections onto convex sets, providing the expectation bound later used in growth-optimal e-values and safe testing.',
+      },
+      {
+        year: 2010,
+        title: 'An Asymptotically Optimal Bandit Algorithm for Bounded Support Models',
+        authors: 'Junya Honda and Akimichi Takemura',
+        venue: 'COLT',
+        url: 'https://www.learningtheory.org/colt2010/papers/29honda.pdf',
+        note: 'Connected minimum Kullback–Leibler divergence with maximal expected logarithmic gain in bounded-support bandits, anticipating the duality used to construct growth-optimal e-values.',
       },
     ],
   },
