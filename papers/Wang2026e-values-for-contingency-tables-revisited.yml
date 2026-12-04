@@ -1,0 +1,33 @@
+title: E-values for Contingency Tables Revisited
+authors: Yongqi Wang, Sebastian Arnold, Francesca Giuffrida, Peter Grünwald, Thorsten Dickhaus
+year: 2026
+arxiv: '2612.04056'
+abstract: >-
+  We study e-values for testing association in 2x2 contingency tables, both for a single
+  table and for tables that arrive sequentially. For a single table, we find that the
+  e-variable proposed by Turner et al., despite its prior-growth optimality for paired data,
+  performs poorly, and that universal inference does worse still, whereas a two-sided
+  version of the uniformly most powerful (UMP) conditional e-variable performs much better.
+  An extensive simulation study shows that, when tables arrive sequentially and the success
+  probability remains fixed, after handling the first table with the UMP e-variable, both
+  the Turner e-variable and a Bayes mixture of conditional e-variables do perform very
+  satisfactorily. The Turner e-variable is asymptotically superior and cheaper to compute,
+  so we recommend it as the default for this case. If success probabilities may change
+  between batches while the odds ratio stays fixed - as e.g. in multi-center trials - we
+  recommend mixture conditional e-variables which remain unaffected, whereas the Turner
+  e-variable loses its power. We illustrate the methods on replication data on the principle
+  of double effect in moral psychology.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.04056v1
+labels:
+  - methodology
+  - e-values
+  - e-processes
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.04056v1
+    arxiv: '2612.04056'
+first_date: '2026-12-02'
+database_added: '2026-12-04'
+database_updated: '2026-12-04'

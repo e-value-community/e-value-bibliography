@@ -1,0 +1,37 @@
+title: Bayesian Mirror for False Discovery Rate Control
+authors: Theodosios Papazoglou, Guosheng Yin
+year: 2026
+arxiv: '2611.38639'
+abstract: >-
+  Controlling the false discovery rate (FDR) is a necessary requirement of variable
+  selection in regression. Recently developed mirror methods achieve this by perturbing each
+  predictor in opposite directions and contrasting the two resulting coefficients, giving a
+  mirror statistic that is symmetric about zero under the null. We propose the Bayesian
+  mirror, which characterises the admissible perturbations of each predictor geometrically,
+  as a sphere of uniquely determined radius in the residual space of the remaining
+  predictors. A uniform prior on the sphere, combined with a cut posterior that keeps the
+  perturbations independent of the response, makes the mirror statistic exactly symmetric
+  under the null at every Monte Carlo iteration. Since these spheres share a common subspace
+  across predictors, each draw reduces to a closed-form two-dimensional update requiring a
+  single factorisation of the design. The Monte Carlo selections are aggregated through the
+  e-Benjamini--Hochberg procedure, yielding asymptotic global FDR control under a spectral
+  condition on the design that replaces the weak-dependence assumptions of existing mirror
+  methods. We further establish power guarantees, including recovery of the full active set
+  by the aggregated procedure, and extend the method to high dimensions through data-split
+  screening. In simulations and a semi-synthetic study on gene expression data, the Bayesian
+  mirror controls the FDR under strong dependence, where most competing methods fail, with
+  competitive power.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.38639v1
+labels:
+  - methodology
+  - e-values
+  - multiple testing
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.38639v1
+    arxiv: '2611.38639'
+first_date: '2026-11-28'
+database_added: '2026-12-04'
+database_updated: '2026-12-04'

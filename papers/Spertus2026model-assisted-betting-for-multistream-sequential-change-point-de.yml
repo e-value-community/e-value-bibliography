@@ -1,0 +1,33 @@
+title: Model-assisted betting for multistream sequential change-point detection and localization
+authors: Jacob Spertus, Bruno Rémillard, Yunhong Lyu, Bouchra Nasri
+year: 2026
+arxiv: '2612.02016'
+abstract: >-
+  We develop a model-assisted strategy to shorten detection delays in multistream sequential
+  change-point detection with test supermartingales. The key device is a spending process,
+  which is a user-defined probability distribution over streams. A spending process can
+  shift in response to past data, placing more weight on streams considered likely to change
+  soon. We show that the resulting detectors control the global average run length or
+  probability of false alarm across streams without relying on the correctness of the
+  underlying model for the spending process. However, an accurate model reduces the
+  aggregated delay between true changes and alarms compared to a uniform Bonferroni
+  adjustment. We propose using an edge-weighted proximity graph to design an effective
+  spending allowance for structured data streams. As a bonus, graphs can encode dependency
+  information that supports efficient joint detection by multiplying or averaging statistics
+  across streams according to the dependency structure. We demonstrate the utility of these
+  algorithms in numerical simulations and in a public health application: monitoring viral
+  concentrations for changes across a network of water treatment sites.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.02016v1
+labels:
+  - methodology
+  - e-processes
+  - e-detectors
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.02016v1
+    arxiv: '2612.02016'
+first_date: '2026-12-01'
+database_added: '2026-12-04'
+database_updated: '2026-12-04'

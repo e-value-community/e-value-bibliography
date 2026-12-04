@@ -3,30 +3,31 @@ authors: Ziyu Xu, Catherine Wang, Larry Wasserman, Kathryn Roeder, Aaditya Ramda
 year: 2025
 arxiv: '2502.05715'
 abstract: >-
-  Researchers often lack the resources to test every hypothesis of interest directly or compute
-  test statistics comprehensively, but often possess auxiliary data from which we can compute an
-  estimate of the experimental outcome. We introduce a novel approach for selecting which
-  hypotheses to query a statistic (e.g., run an experiment, perform expensive computation, etc.)
-  in a hypothesis testing setup by leveraging estimates to compute proxy statistics. Our framework
-  allows a scientist to propose a proxy statistic and then query the true statistic with some
-  probability based on the value of the proxy. We make no assumptions about how the proxy is
-  derived, and it can be arbitrarily dependent on the true statistic. If the true statistic is not
-  queried, the proxy is used in its place. We characterize "active" methods that produce valid
-  p-values and e-values in this setting and utilize this framework in the multiple testing setting
-  to create procedures with false discovery rate (FDR) control. Through simulations and real data
-  analysis of causal effects in scCRISPR screen experiments, we empirically demonstrate that our
-  proxy framework has both high power and low resource usage when our proxies are accurate
-  estimates of the respective true statistics.
+  Researchers often lack the resources to test every hypothesis of interest directly or
+  compute test statistics comprehensively, but also possess auxiliary data from which they
+  can compute an estimate of the experimental outcome. We introduce an approach that uses
+  proxy statistics to select which hypotheses require an experiment or an expensive
+  computation. Our framework allows a scientist to propose a proxy statistic and then query
+  the true statistic with some probability based on the value of the proxy. We make no
+  assumptions about how the proxy is derived, and it can be arbitrarily dependent on the
+  true statistic. If the true statistic is not queried, the proxy is used in its place. We
+  characterize "active" methods that produce valid p-values and e-values in this setting and
+  utilize this framework in the multiple testing setting to create procedures with false
+  discovery rate (FDR) control. Through simulations and a computational illustration using
+  an scCRISPR screen experiment, we show that the proxy framework can retain power while
+  reducing resource usage when the proxies are informative. The formal validity guarantees
+  are broad, but the resulting power and resource savings necessarily depend on proxy
+  quality and on the validity of the queried statistic.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2502.05715
+abstract_source: https://arxiv.org/abs/2502.05715v3
 labels:
-- methodology
-- e-values
-- multiple testing
+  - methodology
+  - e-values
+  - multiple testing
 publications:
-- name: arXiv
-  year: 2025
-  url: https://arxiv.org/abs/2502.05715
-  arxiv: '2502.05715'
+  - name: arXiv
+    year: 2025
+    url: https://arxiv.org/abs/2502.05715v3
+    arxiv: '2502.05715'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-04'

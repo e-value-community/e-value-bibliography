@@ -1,0 +1,37 @@
+title: 'Betting against the simulator: Monte Carlo e-processes under adaptive actions'
+authors: Elena Bortolato
+year: 2026
+arxiv: '2611.37583'
+abstract: >-
+  Multi-arm multi-stage trials, bandits and digital twins collect data adaptively: which arm
+  is observed depends on what has been seen. We test whether a simulator reproduces such a
+  system with e-processes, which allow optional stopping. A score learned by classifying
+  real against simulated outcomes becomes an exact bet when normalised over $M$ fresh
+  simulations. Under adaptive allocation, validity follows from exchangeability if the
+  simulator is run under the action taken and from the current state. This conditioning is
+  also necessary: a simulator that ignores the action makes the expected bet tend to
+  $1+\chi^2$, and the wealth grows exponentially under the null. The actions are moreover a
+  source of power: in an audit of a language-model API, choosing the prompts adaptively
+  makes every score faster by up to 61% in the number of queries. The growth rate of any
+  score splits into a simulation cost, exactly $M/(M+1)$ for local alternatives, and a
+  learning cost, $\mathrm{KL}(Q\|\tilde T)$, where $\tilde T$ is the score's forecast.
+  Treated as a likelihood in the score's parameter, the bet admits exact Bayesian updating:
+  posterior-predictive bets stay within $d\log t$ of the best score in hindsight on every
+  sample path. In a multi-arm multi-stage trial of insulin-dosing strategies with
+  re-assignment of participants, the monitor controls false alarms and identifies the arms
+  on which the simulator fails; monitors that ignore the allocation or the participants'
+  history do not.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.37583v1
+labels:
+  - methodology
+  - e-values
+  - e-processes
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.37583v1
+    arxiv: '2611.37583'
+first_date: '2026-11-27'
+database_added: '2026-12-04'
+database_updated: '2026-12-04'

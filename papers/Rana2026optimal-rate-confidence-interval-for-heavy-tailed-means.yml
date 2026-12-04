@@ -1,0 +1,40 @@
+title: Optimal Rate Confidence Interval for Heavy-Tailed Means
+authors: Abhik Rana, Sarvesh Ravichandran Iyer, Vikas Deep, Sandeep Juneja
+year: 2026
+arxiv: '2611.36050'
+abstract: >-
+  We consider the classical problem of constructing a confidence interval for the mean of a
+  heavy-tailed distribution from $n$ i.i.d. observations, given a known bound on its
+  $(1+\epsilon)$-th absolute moment. We refine the construction that inverts a concentration
+  inequality for the moment-constrained Kullback-Leibler projection $\mathrm{KL}_{\inf}$, a
+  statistic that also arises in heavy-tailed bandits, testing and empirical likelihood. The
+  existing calibration holds for all sample sizes simultaneously, so the resulting intervals
+  form a confidence sequence, at the price of a term $2\log(n+1)$ in the threshold. A
+  confidence interval at a sample size specified in advance does not need this guarantee,
+  and we show that it can avoid the term altogether. An exponential-moment bound for
+  $n\,\mathrm{KL}_{\inf}$, proved by a random sub-sampling combinatorial argument, gives a
+  threshold that depends on $\delta$ alone. The new interval is shown to be asymptotically
+  optimal under a minor technical condition. Its width is at most of order
+  $(\log(1/\delta)/n)^{\min\{1/2,\,\epsilon/(1+\epsilon)\}}$ whenever the empirical
+  distribution satisfies the moment bound, and this order is optimal at every non-degenerate
+  distribution that satisfies the moment bound strictly. We extend the above results to
+  multiple moment constraints under mild conditions. Further, we propose a confidence
+  sequence for the mean using a maximal inequality for reverse sub-martingales whose
+  threshold grows like $O(\log\log n)$ instead of $O(\log n)$. At last, in our experiments,
+  our proposed intervals are considerably narrower than existing methods in most settings,
+  and competitive in the others.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2611.36050v2
+labels:
+  - theory
+  - methodology
+  - confidence sequences
+  - probability theory
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2611.36050v2
+    arxiv: '2611.36050'
+first_date: '2026-11-26'
+database_added: '2026-12-04'
+database_updated: '2026-12-04'

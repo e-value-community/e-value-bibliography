@@ -1,33 +1,39 @@
-title: Improved Catoni-Type Confidence Sequences for Estimating the Mean When the Variance Is Infinite
+title: >-
+  Improved Catoni-Type Confidence Sequences for Estimating the Mean When the Variance Is
+  Infinite
 authors: Chengfu Wei, Jordan Stoyanov, Yiming Chen, Zijun Chen
 year: 2024
 arxiv: '2409.04198'
 abstract: >-
-  We consider a discrete time stochastic model with infinite variance and study the mean
-  estimation problem as in Wang and Ramdas (2023). We refine the Catoni-type confidence sequence
-  (abbr. CS) and use an idea of Bhatt et al. (2022) to achieve notable improvements of some
-  currently existing results for such model. Specifically, for given $α\in (0, 1]$, we assume that
-  there is a known upper bound $ν_α > 0$ for the $(1 + α)$-th central moment of the population
-  distribution that the sample follows. Our findings replicate and `optimize' results in the above
-  references for $α= 1$ (i.e., in models with finite variance) and enhance the results for $α< 1$.
-  Furthermore, by employing the stitching method, we derive an upper bound on the width of the CS
-  as $\mathcal{O} \left(((\log \log t)/t)^{\fracα{1+α}}\right)$ for the shrinking rate as $t$
-  increases, and $\mathcal{O}(\left(\log (1/δ)\right)^{\frac{α}{1+α}})$ for the growth rate as $δ$
-  decreases. These bounds are improving upon the bounds found in Wang and Ramdas (2023). Our
-  theoretical results are illustrated by results from a series of simulation experiments.
-  Comparing the performance of our improved $α$-Catoni-type CS with the bound in the above cited
-  paper indicates that our CS achieves tighter width.
+  We construct an improved Catoni-type confidence sequence (CS) for estimating the unknown
+  constant conditional mean of an adapted discrete-time stochastic process whose variance
+  may be infinite but whose conditional absolute central moment of order $(1+\alpha)$,
+  $\alpha\in(0,1]$, has a known uniform bound. Our model is beyond the traditional i.i.d.
+  case. The construction is developed within the Catoni-type supermartingale framework and
+  incorporates a sharper calibration of the influence function. Under stated sufficient
+  conditions, we obtain improved explicit width bounds. The standard stitching method yields
+  a CS with coverage from the first observation and a high-probability time-uniform width
+  bound beyond a computable deterministic threshold. For fixed error level $\delta$, the
+  bound has a shrinkage rate of $O(((\log\log t)/t)^{\alpha/(1+\alpha)})$ as the sample size
+  $t\to\infty$, and the width of the same CS converges to zero almost surely at this rate.
+  Within the stated admissible range, the bound has a growth rate of
+  $O((\log(1/\delta))^{\alpha/(1+\alpha)})$ as the error level $\delta\to 0$. At the
+  benchmark calibration and for $\alpha\in(0,1)$, the proposed bound has a smaller width
+  constant than the comparison bound without increasing the sufficient sample-size
+  threshold. Simulations under two heavy-tailed models with infinite variance show smaller
+  empirical mean interval widths for the proposed CSs.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2409.04198
+abstract_source: https://arxiv.org/abs/2409.04198v3
 labels:
-- methodology
-- e-values
-- e-processes
-- confidence sequences
+  - theory
+  - methodology
+  - e-values
+  - e-processes
+  - confidence sequences
 publications:
-- name: arXiv
-  year: 2024
-  url: https://arxiv.org/abs/2409.04198
-  arxiv: '2409.04198'
+  - name: arXiv
+    year: 2024
+    url: https://arxiv.org/abs/2409.04198v3
+    arxiv: '2409.04198'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-04'
