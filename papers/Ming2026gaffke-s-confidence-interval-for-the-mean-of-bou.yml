@@ -1,37 +1,35 @@
-title: Gaffke's confidence interval for the mean of bounded data is inadmissible but asymptotically efficient
+title: A triply efficient finite-sample confidence interval for bounded means
 authors: Jiahao Ming, Aaditya Ramdas, Yi Shen, Ruodu Wang, Ian Waudby-Smith
 year: 2026
 arxiv: '2607.18661'
 abstract: >-
-  Given observations $\mathbf x=(x_1,\dots,x_n)$, Gaffke (2005) defined \[ K_n(\mathbf
-  x)=\mathbb{P}_{\mathbf D}\!\left\{\sum_{i=1}^n x_iD_i\le 1\right\}, \qquad
-  (D_0,D_1,\ldots,D_n)\sim\mathrm{Dirichlet}(1,\ldots,1), \] and conjectured that it is a
-  $p$-value whenever the inputs are independent e-values. Recently, Vlassis and Thomas (2026)
-  proved this conjecture. Inverting the tests for observations in $[0,1]$ gives the confidence
-  interval studied by Learned-Miller and Thomas (2020), which reduces to Clopper--Pearson for
-  Bernoulli data. We give a finite- and large-sample account of Gaffke's test and interval. First,
-  for every $\mathbf x\in[0,\infty)^n$ and every elementary symmetric polynomial $e_k$, \(
-  K_n(\mathbf x)e_k(\mathbf x)\le {n\choose k}, \) so the Gaffke $p$-value never larger than the
-  SymPol $p$-value of Ming et al. (2026). However, Gaffke's p-value is inadmissible. For $n=2$, we
-  construct a valid rule that is strictly smaller on mixed configurations and is the unique
-  admissible rule that dominates $K_2$. A neutral-face extension proves inadmissibility of $K_n$
-  for every $n\ge2$. If one independent uniform random variable is allowed, there is an even
-  simpler full-dimensional improvement: on the upper orthant, where $K_n(\mathbf x)=1/\prod_i
-  x_i$, replace it by $U/\prod_i x_i$. The equal-tail Gaffke confidence interval $I_n$ is
-  nevertheless first-order asymptotically efficient: for iid observations on $[0,1]$ with unknown
-  variance $σ^2>0$, \[ \sqrt n\,\operatorname{Width}(I_n)\longrightarrow
-  2σz_{1-α/2}\qquad\text{almost surely}. \] Our simulations also find that, among a variety of
-  bounded-mean intervals considered, the Gaffke interval is the shortest, including comparisons
-  with a recent empirical Berry--Esseen procedure having the same first-order Gaussian target.
+  Given observations $\mathbf x \in \mathbb R^n_+$, Gaffke defined a statistic $K_n(\mathbf
+  x)$ and conjectured that it is a p-value whenever the inputs are independent e-values.
+  Recently, Vlassis and Thomas proved this conjecture. Given iid data in $[0,1]$, this can
+  be used to derive Gaffke's confidence interval for their mean. We give a nuanced finite-
+  and large-sample account of Gaffke's p-value and interval. We first find that Gaffke's
+  p-value is inadmissible and can be improved. For $n=2$, we construct the unique admissible
+  rule that dominates $K_2$. For $n\ge3$, we construct a symmetric nonincreasing strict
+  dominator, and find an admissible completion mechanism for any merger. Despite its
+  inadmissibility, for iid data with unknown variance $\sigma^2>0$, the equal-tail Gaffke
+  confidence interval $I_n$ is first-order asymptotically efficient (including sharp
+  constants) in three different senses. First, at every fixed confidence level $1-\alpha$,
+  its asymptotic width exactly matches that of the central limit theorem
+  (``Gaussian-efficient''). Second, it is efficient in the regime where $\alpha \to 0$, $n
+  \to \infty$ such that $\alpha = e^{-o(n)}$ (moderate deviations), and third, when
+  $\log(1/\alpha)/n$ converges to a constant (large deviations). It is the only one we know
+  of with this property. Our simulations also find that, among a variety of bounded-mean
+  intervals and settings, Gaffke's is always the shortest.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2607.18661
+abstract_source: https://arxiv.org/abs/2607.18661v2
 labels:
-- methodology
-- e-values
+  - theory
+  - methodology
+  - e-values
 publications:
-- name: arXiv
-  year: 2026
-  url: https://arxiv.org/abs/2607.18661
-  arxiv: '2607.18661'
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2607.18661v2
+    arxiv: '2607.18661'
 database_added: '2026-10-20'
-database_updated: '2026-10-22'
+database_updated: '2026-12-06'
