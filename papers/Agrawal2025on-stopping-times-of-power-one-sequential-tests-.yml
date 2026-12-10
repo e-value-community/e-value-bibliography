@@ -5,28 +5,36 @@ arxiv: '2504.19952'
 abstract: >-
   We present two general lower bounds for stopping times of sequential tests between arbitrary
   composite nulls $\mathcal P$ and alternatives $\mathcal Q$. The first lower bound is for the
-  ``Wald setting'' where the type-1 error level $α$ approaches zero for a fixed alternative $Q \in
-  \mathcal Q$, and equals $\log(1/α)$ divided by a certain infimum KL divergence between $\mathcal
-  P$ and $Q$, termed $\operatorname{KL_{inf}}$. The second lower bound applies to the ``Farrell
-  setting'', where $α$ is fixed and $\operatorname{KL_{inf}}$ approaches $0$ along a sequence of
-  alternatives such that the required expected sample size along that sequence is of order at
-  least $\operatorname{KL^{-1}_{inf}} \log \log \operatorname{KL^{-1}_{inf}}$. Our main
-  contribution is the generality of these bounds, which hold in non-parametric, composite
-  settings, without requiring a dominating reference measure, substantially generalizing the known
-  parametric results. We also provide sufficient conditions for matching upper bounds and show
-  that these are met in several nontrivial non-parametric cases.
+  ``Wald setting''. For each fixed alternative $Q$ and type-1 error level $\alpha$, every
+  level-$\alpha$ power-one test satisfies $\mathbb{E}_{Q}[\tau_\alpha] \ge \log(1/\alpha) /
+  d(Q,\mathcal P)$, where $d$ is the asymptotic per-observation $\operatorname{KL}$ divergence
+  of $Q$ to the bipolar of the finite-sample nulls. This bound can be strictly stronger than
+  the classical bound involving the infimum of certain $\operatorname{KL}$ divergences to the
+  null, termed as $\operatorname{KL}_{\inf}(Q,\mathcal P)$. The same constant also lower-bounds
+  the normalized stopping time for nested tests almost surely, as $\alpha$ approaches $0$. The
+  second lower bound applies to the ``Farrell setting'', where $\alpha$ is fixed and
+  $\operatorname{KL}_{\inf}$ approaches $0$ along a sequence of alternatives. We show that the
+  required expected sample size along that sequence is of order at least
+  $\operatorname{KL^{-1}_{inf}} \log \log \operatorname{KL^{-1}_{inf}}$. Our main contribution
+  is the generality of these bounds, which hold in non-parametric, composite settings, without
+  requiring a dominating reference measure, substantially generalizing the known parametric
+  results. We complement these lower bounds with matching upper bounds. In the Wald setting, we
+  show that under a single growth condition, there exists a test that attains the lower bound,
+  both almost surely and in expectation. In the Farrell setting, we provide sufficient
+  conditions for attaining the iterated-logarithmic rate. We show that these conditions are met
+  in several nontrivial non-parametric cases.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2504.19952
+abstract_source: https://arxiv.org/abs/2504.19952v3
 labels:
-- methodology
-- theory
-- e-values
-- e-processes
-- probability theory
+  - methodology
+  - theory
+  - e-values
+  - e-processes
+  - probability theory
 publications:
-- name: arXiv
-  year: 2025
-  url: https://arxiv.org/abs/2504.19952
-  arxiv: '2504.19952'
+  - name: arXiv
+    year: 2025
+    url: https://arxiv.org/abs/2504.19952v3
+    arxiv: '2504.19952'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-10'

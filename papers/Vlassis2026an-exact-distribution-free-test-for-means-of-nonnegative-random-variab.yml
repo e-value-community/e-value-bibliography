@@ -1,0 +1,28 @@
+title: An Exact Distribution-Free Test for Means of Nonnegative Random Variables
+authors: Nikos Vlassis, Philip S. Thomas
+year: 2026
+arxiv: '2607.08415'
+abstract: >-
+  We consider the problem of testing whether independent nonnegative random variables, possibly
+  with different distributions, all have mean at most a specified threshold. In 2005, Gaffke
+  devised a test statistic for this problem, based on Dirichlet-weighted averages of the data,
+  and conjectured its finite-sample validity as a p-value. We prove this conjecture. The proof
+  reduces the problem to two-point laws and builds, one variable at a time, an auxiliary law
+  under which validity follows directly and which dominates the product law of the two-point
+  variables on every event that is increasing in the observations. The construction relies on
+  the log-concavity of densities of exponential sums. The statistic can also be used to combine
+  independent e-values and, by inversion, to construct confidence bounds for means.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2607.08415v2
+labels:
+  - theory
+  - e-values
+  - probability theory
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2607.08415v2
+    arxiv: '2607.08415'
+first_date: '2026-07-09'
+database_added: '2026-12-10'
+database_updated: '2026-12-10'

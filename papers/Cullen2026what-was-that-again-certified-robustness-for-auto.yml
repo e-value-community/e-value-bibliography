@@ -12,10 +12,12 @@ abstract: >-
   dual-gate diagnostic pipeline: a Two-Sided Atomic Audit that accumulates statistical wealth
   to certify both token existence and adversarial exclusion, and a Rank-Based Tournament that
   selects the winning sequence. Our evaluations across four diverse architectures demonstrate
-  up to a 55% relative reduction in Word Error Rate, while also providing granular word- and
-  sentence-level certifications to enhance acoustic security.
+  up to a $55\%$ relative reduction in Word Error Rate, while also providing granular word- and
+  sentence-level certifications to enhance acoustic security. Crucially, our approach produces
+  certifications that are correlated with the WER, providing a viable avenue for measuring ASR
+  performance in deployed systems, where the ground-truth transcription is unavailable.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2606.27698v2
+abstract_source: https://arxiv.org/abs/2606.27698v3
 labels:
   - applications
   - e-values
@@ -27,8 +29,8 @@ publications:
     url: https://neurips.cc/virtual/2026/poster/148192
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2606.27698v2
+    url: https://arxiv.org/abs/2606.27698v3
     arxiv: '2606.27698'
 first_date: '2026-06-26'
 database_added: '2026-11-17'
-database_updated: '2026-11-17'
+database_updated: '2026-12-10'

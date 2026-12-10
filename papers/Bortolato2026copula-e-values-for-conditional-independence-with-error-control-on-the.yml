@@ -1,0 +1,35 @@
+title: Copula E-values for Conditional Independence, with Error Control on the Causal Skeleton
+authors: Elena Bortolato, Enrico Roma
+year: 2026
+arxiv: '2612.10837'
+abstract: >-
+  Constraint-based causal discovery reconstructs the skeleton of a causal DAG from a sequence
+  of adaptive, dependent conditional-independence (CI) tests, with unknown conditional laws. We
+  propose copula e-values, nonparametric estimates of the growth-rate optimal model-X e-value:
+  on the uniform scale of the conditional probability integral transforms, this e-value is the
+  likelihood ratio given by the copula density of the transformed pair. We instantiate this
+  idea in three variants. e-Lancaster estimates the copula density with a tensor-product
+  Legendre expansion, capturing dependence in spread and skewness as well as in the mean;
+  e-Lancaster-Z lets the expansion coefficients vary with the conditioning variables; and e-NCP
+  uses a learned low-rank expansion. When the conditional laws are estimated, a doubly
+  normalised e-value is doubly robust: an exact identity links its mean inflation to the
+  product of the two calibration errors. Edge e-values, the minimum e-value of a pair over its
+  tested conditioning sets, combined with e-BH or e-Bonferroni, control the FDR or FWER of the
+  skeleton under arbitrary dependence, provided that a fixed separating set of each
+  non-adjacent pair is tested. Simulations with nonlinear mechanisms show high power with low
+  empirical FDR. On the Sachs protein network, our methods recover more consensus edges than
+  competing approaches.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.10837v1
+labels:
+  - methodology
+  - e-values
+  - multiple testing
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.10837v1
+    arxiv: '2612.10837'
+first_date: '2026-12-07'
+database_added: '2026-12-10'
+database_updated: '2026-12-10'

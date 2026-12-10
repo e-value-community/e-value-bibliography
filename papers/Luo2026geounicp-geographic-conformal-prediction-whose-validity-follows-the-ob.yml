@@ -1,0 +1,36 @@
+title: 'GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design'
+authors: Peng Luo
+year: 2026
+arxiv: '2612.12519'
+abstract: >-
+  Geographic models map outcomes and explanations at unobserved places, where decisions need
+  ranges that can be trusted. Whether a range deserves trust depends less on the model than on
+  how places entered the data: by random or unequal-probability sampling, as whole clusters, at
+  convenient sites, or through audits of a new region. Published geographic conformal methods
+  supply locality but are built for random, dense observations; GeoUniCP keeps them as special
+  cases, taking locality from neighbors and validity from the observation design. Under
+  unit-level probability designs, intervals and joint boxes for explanation vectors reach
+  nominal coverage on average over unobserved units in finite samples, whatever the spatial
+  dependence; whole-cluster samples bound expected misses relative to expected targets;
+  screening controls the false discovery rate under fixed-weight designs. Nonrandom sites
+  receive diagnostics; a simple random audit restores a guarantee whose exact law sizes the
+  audit. On benchmark maps, coverage followed the design wherever a guarantee applied; ignoring
+  it lowered coverage most in the least-sampled places. Survey weights improved estimated
+  coverage of small lakes, most of a national lake population; random audits calibrated a PM2.5
+  model transferred to China's sparse west; and joint boxes covered whole house-price
+  explanation vectors at the target rate.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.12519v1
+labels:
+  - methodology
+  - applications
+  - e-values
+  - multiple testing
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.12519v1
+    arxiv: '2612.12519'
+first_date: '2026-12-08'
+database_added: '2026-12-10'
+database_updated: '2026-12-10'

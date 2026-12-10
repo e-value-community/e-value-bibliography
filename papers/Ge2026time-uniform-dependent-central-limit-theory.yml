@@ -3,31 +3,34 @@ authors: Mingxuan Ge, Yanlong Liu
 year: 2026
 arxiv: '2610.29288'
 abstract: >-
-  We establish a near-optimal almost sure invariance principle for nonstationary time series under
-  the functional dependence measure (FDM) framework. This result yields a universal time-uniform
-  dependent central limit theorem, which serves as the basis for anytime-valid inference. In
-  particular, we instantiate the theorem through asymptotic confidence sequences (AsympCSs),
-  time-uniform counterparts of asymptotic confidence intervals obtained via central limit
-  theorems, extending those originally proposed in Waudby-Smith et al. (2024) to time series with
-  serial dependence. We further refine the original definition because, as we show, it can admit
-  AsympCSs that fail to achieve asymptotic time-uniform coverage even for independent and
-  identically distributed settings. We address this issue by adding a simple eventual-inclusion
-  condition, which in turn permits more flexible variance estimation. In time-series settings,
-  this relaxation can substantially ease restrictions on bandwidth and kernel selection. For
-  feasible implementation of AsympCSs, we establish strong consistency of HAC variance estimators
-  under the FDM framework, accommodating a wider range of commonly used bandwidth choices than
-  existing results under mixing conditions. As illustrations, we construct AsympCSs for algorithms
-  with Markovian structure and time-series-based causal estimands.
+  Recent work on anytime-valid inference has increasingly used almost sure invariance
+  principles to extend the applicability of the central limit theorem from fixed-time to
+  time-uniform settings. We establish a near-optimal almost sure invariance principle for
+  nonstationary time series with serial dependence under the functional dependence measure
+  framework. This result yields a universal time-uniform dependent central limit theorem, which
+  allows valid inference at arbitrary stopping times without penalties for peeking at the data.
+  We instantiate the theorem through a refined notion of asymptotic confidence sequences,
+  time-uniform counterparts of asymptotic confidence intervals. Our refinement is critical to
+  achieving asymptotic time-uniform coverage even for independent and identically distributed
+  processes, and can substantially ease restrictions on bandwidth and kernel selection in
+  time-series settings. For practical implementation, we establish strong consistency of
+  heteroskedasticity and autocorrelation consistent variance estimators under the functional
+  dependence measure framework. Our theoretical advances open up a wide range of previously
+  infeasible applications. As an illustration, we construct asymptotic confidence sequences for
+  causal estimands in time-series experiments with nonstationary estimating scores that need
+  not form martingale difference sequences. In a web authentication experiment, our results
+  enable early stopping with only 9.85% of the total sample size.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2610.29288v2
+abstract_source: https://arxiv.org/abs/2610.29288v3
 labels:
   - methodology
   - confidence sequences
   - probability theory
+  - theory
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2610.29288
+    url: https://arxiv.org/abs/2610.29288v3
     arxiv: '2610.29288'
 database_added: '2026-10-22'
-database_updated: '2026-11-05'
+database_updated: '2026-12-10'

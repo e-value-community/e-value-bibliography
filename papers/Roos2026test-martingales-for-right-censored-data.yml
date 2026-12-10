@@ -1,0 +1,29 @@
+title: Test martingales for right-censored data
+authors: Dante de Roos, Tijn Jacobs
+year: 2026
+arxiv: '2612.12826'
+abstract: >-
+  We develop a class of two-sample tests for the equality of hazards with right-censored data
+  that can be used to target both proportional and nonproportional hazard alternatives. The
+  tests are based on test martingales and are valid at every sample size. We completely
+  characterize all test martingales for this problem. Specifically, all test martingales arise
+  from a predictable weight process, which can be chosen to target alternatives of interest.
+  The power of the tests tends to one under mild regularity assumptions. We derive the optimal
+  weight against any specific alternative and work out two examples: delayed treatment effects
+  and crossing hazards. We study the power of the proposed tests through simulations and apply
+  the tests to the VITAL trial which aims to detect a late treatment effect of vitamin D on
+  cancer death.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.12826v1
+labels:
+  - methodology
+  - theory
+  - e-processes
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.12826v1
+    arxiv: '2612.12826'
+first_date: '2026-12-08'
+database_added: '2026-12-10'
+database_updated: '2026-12-10'

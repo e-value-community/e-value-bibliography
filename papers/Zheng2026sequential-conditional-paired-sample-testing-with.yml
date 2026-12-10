@@ -3,30 +3,29 @@ authors: Xiaoyi Zheng, Hong Zhang
 year: 2026
 arxiv: '2611.22886'
 abstract: >-
-  In this paper, we study sequential conditional paired-sample testing, where the goal is to
-  assess whether two conditional distributions are equal given a common set of covariates.
-  This problem arises naturally in model monitoring, where the goal is to continuously
-  assess the predictions of a model, and in online comparisons, where responses are compared
-  conditional on shared covariates. To address this problem, we propose SCPT, a
-  nonparametric, anytime-valid procedure for sequential conditional paired-sample testing.
-  SCPT uses sequential estimates of a conditional kernel discrepancy to construct a test
-  martingale for continuous monitoring. The procedure provides time-uniform Type I error
-  control and is consistent for a broad class of data-generating processes. We further
-  extend SCPT to accommodate more general dependence structures, comparisons involving
-  multiple auxiliary streams, and also conditional goodness-of-fit testing. Numerical
-  simulations and real-data experiments show that SCPT effectively detects differences in
-  conditional distributions in streaming data, demonstrating its practical utility in
-  real-world applications.
+  In this paper, we study sequential conditional paired-sample testing, which assesses whether
+  two conditional distributions are equal given a common set of covariates. This problem arises
+  naturally in model monitoring, where the goal is to continuously evaluate discrepancies
+  between predictions and observed labels conditional on covariates. It also arises in other
+  online settings where responses are compared given shared covariates. To address the problem,
+  we propose SCPT, a nonparametric, anytime-valid procedure for sequential conditional
+  paired-sample testing. SCPT uses sequential estimates of a conditional kernel discrepancy to
+  construct a test martingale for continuous monitoring. The procedure provides time-uniform
+  Type I error control and is consistent for a broad class of data-generating processes. We
+  further extend SCPT to accommodate more general dependence structures, comparisons involving
+  multiple auxiliary streams, and conditional goodness-of-fit testing. Simulations and
+  real-data experiments show that SCPT effectively detects differences in conditional
+  distributions in streaming data, demonstrating its practical utility.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2611.22886v3
+abstract_source: https://arxiv.org/abs/2611.22886v4
 labels:
   - methodology
   - e-processes
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2611.22886v3
+    url: https://arxiv.org/abs/2611.22886v4
     arxiv: '2611.22886'
 first_date: '2026-11-17'
 database_added: '2026-11-20'
-database_updated: '2026-12-04'
+database_updated: '2026-12-10'
