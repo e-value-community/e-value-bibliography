@@ -3,25 +3,21 @@ authors: Claudia Di Caterina, Luigi Pace, Alessandra Salvan, Nicola Sartori
 year: 2026
 arxiv: '2609.20496'
 abstract: >-
-  Classical confidence intervals, when repeatedly obtained on accumulating data at different
-  sample sizes, produce contradictory inferences with high probability. We propose a simple and
-  efficient strategy for computing, instead, mixture confidence sequences for regression
-  coefficients in generalized linear models under this sequential framework. Simulations
-  demonstrate the computational convenience of our approach and the importance of drawing
-  inferential conclusions based on these anytime-valid tools when observations become available in
-  batches over time. The usefulness of the proposed procedure is also shown in the analysis of
-  streaming data from the American National Automotive Sampling System.
+  Confidence intervals repeatedly obtained on accumulating data often yield contradictory
+  inferences. Under this sequential framework, we propose an efficient strategy for computing
+  mixture confidence sequences for regression coefficients in generalized linear models.
+  Simulations and an application to streaming data demonstrate its usefulness.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2609.20496
+abstract_source: https://arxiv.org/abs/2609.20496v2
 labels:
-- methodology
-- e-values
-- e-processes
-- confidence sequences
+  - methodology
+  - e-values
+  - e-processes
+  - confidence sequences
 publications:
-- name: arXiv
-  year: 2026
-  url: https://arxiv.org/abs/2609.20496
-  arxiv: '2609.20496'
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2609.20496v2
+    arxiv: '2609.20496'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-21'

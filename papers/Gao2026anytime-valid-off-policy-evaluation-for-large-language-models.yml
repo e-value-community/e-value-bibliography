@@ -1,0 +1,35 @@
+title: Anytime-Valid Off-Policy Evaluation for Large Language Models
+authors: Hongfu Gao, Dingzi Guo, Yiming Liu, Wang Zhou
+year: 2026
+arxiv: '2612.20518'
+abstract: >-
+  Accurate evaluation of whether a candidate model or configuration outperforms the current one
+  is central to deploying large language models (LLMs). Such evaluation typically relies on
+  logged deployment data, which are collected adaptively and are costly to obtain, while
+  practitioners monitor the results continuously. In this paper, we propose Martingale
+  Empirical Likelihood for Off-Policy Evaluation (MEL-OPE), a principled and efficient
+  framework for anytime-valid inference on the candidate's value from such data. MEL-OPE builds
+  doubly robust scores from earlier episodes and combines them with calibration moments through
+  predictable empirical-likelihood $e$-processes to construct confidence sequences.
+  Theoretically, we show that the confidence sequence remains valid under adaptive logging and
+  optional stopping, even when the action-value estimates are not consistent. Its log
+  $e$-process is asymptotically equivalent to the classical profile empirical likelihood ratio
+  after a logarithmic correction. The variance constant in its width equals the semiparametric
+  efficiency bound of the limiting behavior policy when the calibration features capture the
+  action-value error. Experiments demonstrate that MEL-OPE maintains coverage while producing
+  narrower confidence sequences than baselines.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.20518v1
+labels:
+  - methodology
+  - applications
+  - e-processes
+  - confidence sequences
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.20518v1
+    arxiv: '2612.20518'
+first_date: '2026-12-13'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

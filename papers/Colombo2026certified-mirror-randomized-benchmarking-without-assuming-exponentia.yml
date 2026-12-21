@@ -1,0 +1,35 @@
+title: Certified mirror randomized benchmarking without assuming exponential decay
+authors: Nicolo Colombo
+year: 2026
+arxiv: '2612.29350'
+abstract: >-
+  Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers
+  report, such as layer error rates, layer fidelities, and errors per layered gate. Computing
+  their uncertainty requires assuming the process polarization decays exponentially with the
+  circuit depth. The assumption rarely holds in real-world hardware. We compute error bars that
+  are valid without it and for a finite number of circuits. The distribution of the random
+  circuits is also arbitrary and can be fixed in advance. We only require that the circuits are
+  sampled independently: the device may drift during a run, and the guarantees then hold for
+  its performance averaged over the run. Focusing on MRB, we obtain our certified confidence
+  intervals for the process polarization using a recent testing-by-betting statistical
+  approach. The intervals hold simultaneously for every depth range. To compare with standard
+  RB all-depth average error rates, we use the certified intervals to design a test of the
+  exponential decay assumption. When the test rejects the assumption, we quantify the departure
+  from an exponential decay within the certified intervals for all depths. We prove our claims
+  theoretically and test them against traditional approaches, such as $\chi^2$ and bootstrap,
+  on simulations matched to, and runs on, Rigetti and IBM superconducting processors.
+  Remarkably, we rejected the exponential-decay hypothesis in all our hardware runs, showing
+  the practical need for assumption-free certification.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.29350v1
+labels:
+  - applications
+  - e-values
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.29350v1
+    arxiv: '2612.29350'
+first_date: '2026-12-17'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

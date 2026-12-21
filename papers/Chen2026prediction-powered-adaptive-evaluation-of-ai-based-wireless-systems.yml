@@ -1,0 +1,41 @@
+title: Prediction-Powered Adaptive Evaluation of AI-based Wireless Systems
+authors: Jiechen Chen, Tamerlan Aghayev, Salvatore D'Oro, Michele Polese, Osvaldo Simeone
+year: 2026
+arxiv: '2612.14748'
+abstract: >-
+  Benchmarks for AI-based wireless functions ideally combine a large test dataset, or
+  alternatively a simulation or emulation platform, with a library of historical models that
+  were designed and evaluated by others. Evaluating a new candidate model on such a benchmark
+  can be costly, since each test sample may require a ray-tracing simulation, a real-time
+  network emulation, or a slot on shared hardware-in-the-loop infrastructure. This paper
+  addresses the problem of estimating the performance of a candidate model on a fixed benchmark
+  with statistically valid guarantees, while evaluating the model on as few test instances as
+  possible. To this end, we introduce adaptive prediction-powered evaluation (aPPE). aPPE uses
+  a factor model fitted on the outcomes of the historical models to predict the outcomes of the
+  candidate model, selects the test samples adaptively, and corrects the predictions via
+  inverse-probability weighting. A mixture of betting-based e-processes over several levels of
+  reliance on the predictions yields a confidence sequence that contains the benchmark
+  performance at all evaluation rounds with a prescribed probability. Therefore, the evaluator
+  can stop as soon as the current confidence interval is sufficiently narrow, and the guarantee
+  holds in finite samples and for any accuracy of the predictions, which affect only sample
+  efficiency. Experiments on modulation classification with the RadioML~2018.01A dataset, on
+  sensing-aided beam prediction with the DeepSense~6G dataset, on MIMO-OFDM channel estimation
+  with Sionna Bench, and on AI-aided link adaptation in a real-time OpenAirInterface-based
+  network emulator show that aPPE maintains the nominal coverage under data-dependent stopping,
+  whereas fixed-budget prediction powered evaluation does not, and that aPPE reduces the
+  emulation time by 75\% to 90\% as compared to full validation.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.14748v1
+labels:
+  - methodology
+  - applications
+  - e-processes
+  - confidence sequences
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.14748v1
+    arxiv: '2612.14748'
+first_date: '2026-12-09'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

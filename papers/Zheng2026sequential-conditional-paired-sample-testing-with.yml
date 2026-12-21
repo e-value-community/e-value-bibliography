@@ -4,28 +4,28 @@ year: 2026
 arxiv: '2611.22886'
 abstract: >-
   In this paper, we study sequential conditional paired-sample testing, which assesses whether
-  two conditional distributions are equal given a common set of covariates. This problem arises
-  naturally in model monitoring, where the goal is to continuously evaluate discrepancies
-  between predictions and observed labels conditional on covariates. It also arises in other
-  online settings where responses are compared given shared covariates. To address the problem,
-  we propose SCPT, a nonparametric, anytime-valid procedure for sequential conditional
-  paired-sample testing. SCPT uses sequential estimates of a conditional kernel discrepancy to
-  construct a test martingale for continuous monitoring. The procedure provides time-uniform
-  Type I error control and is consistent for a broad class of data-generating processes. We
-  further extend SCPT to accommodate more general dependence structures, comparisons involving
-  multiple auxiliary streams, and conditional goodness-of-fit testing. Simulations and
-  real-data experiments show that SCPT effectively detects differences in conditional
-  distributions in streaming data, demonstrating its practical utility.
+  two conditional distributions are equal given a common covariate profile. This problem arises
+  naturally in model monitoring, where one wishes to continuously evaluate discrepancies
+  between model outputs and observed labels conditional on predictors. It also arises in other
+  online settings where responses are compared given shared conditioning variables. To address
+  this problem, we propose a nonparametric, anytime-valid testing procedure that uses
+  sequential estimates of a conditional kernel discrepancy for continuous monitoring. The
+  proposed method provides time-uniform Type I error control and is consistent for a broad
+  class of data-generating processes. It can also be extended to additional sequential testing
+  problems, including conditional goodness-of-fit testing. We demonstrate the practical utility
+  of our method through extensive simulation studies and two real-world examples: comparing two
+  environmental sensors and monitoring conditional density networks trained to predict taxi
+  drop-off locations.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2611.22886v4
+abstract_source: https://arxiv.org/abs/2611.22886v6
 labels:
   - methodology
   - e-processes
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2611.22886v4
+    url: https://arxiv.org/abs/2611.22886v6
     arxiv: '2611.22886'
 first_date: '2026-11-17'
 database_added: '2026-11-20'
-database_updated: '2026-12-10'
+database_updated: '2026-12-21'

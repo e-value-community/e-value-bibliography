@@ -1,0 +1,28 @@
+title: 'Multivariate Betting: Leveraging the Covariance for Sequential Mean Testing'
+authors: Sebastian Arnold, Pietro Masini, Johanna Ziegel
+year: 2026
+arxiv: '2612.14533'
+abstract: >-
+  We study sequential tests for the multivariate one-sided mean hypothesis by constructing
+  powerful e-processes based on multivariate betting strategies. While univariate betting has
+  been studied extensively in the literature, its multivariate counterpart has received
+  comparatively little attention. We characterise optimal bets that exploit the dependence
+  structure between coordinates as constrained maximisers of a quadratic functional, and
+  compare their growth rates with those of the standard averaging construction, which averages
+  separately constructed coordinatewise e-processes. We study multivariate betting in detail
+  for bounded and Gaussian random vectors, illustrate our theoretical findings through
+  simulations, and demonstrate our methods in a real-data case study.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.14533v1
+labels:
+  - methodology
+  - e-processes
+  - e-values
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.14533v1
+    arxiv: '2612.14533'
+first_date: '2026-12-09'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

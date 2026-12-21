@@ -1,0 +1,37 @@
+title: Why ARL control (alone) can be meaningless in sequential change detection, and a fix
+authors: Aaditya Ramdas
+year: 2026
+arxiv: '2612.19498'
+abstract: >-
+  Barnard, Mei, Tartakovsky and many others have warned that the average run length (ARL) to
+  false alarm gives an incomplete account of a sequential change detector. Nevertheless, new
+  methods continue to be calibrated solely by their ARL. We give an paradoxical example showing
+  that ARL control by itself can be completely meaningless as evidence of a change. We
+  construct a countable class \(\cP\) of iid pre-change distributions and a single iid
+  post-change distribution \(Q\), and for any \(b\ge2\), we construct a detector that has ARL
+  exactly \(b\) under every $P$ and worst-case expected detection delay equal to two. This
+  would ordinarily suggest that the change must be huge and extremely easy to detect. However,
+  at every sample size \(m\), \(Q^{\otimes m}\) lies in the total-variation closure of the
+  convex hull of \(\{P^{\otimes m}:P\in\cP\}\), and so no batch or sequential test can
+  distinguish \(Q\) from \(\cP\) with power exceeding its size. (The detector balances a large
+  probability of early false alarms and a small probability of a late alarm.) Following Yakir,
+  we advocate supplementing ARL control with the fixed-horizon inequality (FHI):
+  \(P^\infty(T\le n)\le n/b\) for every \(P\in\cP\) and every \(n\), as holds for a geometric
+  run length of mean \(b\). Classical likelihood-ratio CUSUM and Shiryaev--Roberts procedures,
+  as well as all e-detectors, already control both ARL and FHI. We show that the stopping times
+  controlling ARL and FHI are precisely the boundary crossing times of a larger class of new
+  processes that we call \emph{moderate e-detectors}.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.19498v1
+labels:
+  - theory
+  - methodology
+  - e-detectors
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.19498v1
+    arxiv: '2612.19498'
+first_date: '2026-12-11'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

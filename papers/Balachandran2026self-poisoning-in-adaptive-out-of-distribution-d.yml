@@ -1,35 +1,42 @@
 title: >-
-  Self-Poisoning in Adaptive Out-of-Distribution Detection: A Sharp-Threshold Theory and Certified
-  Label-Free Calibration
+  Self-Poisoning in Adaptive Out-of-Distribution Detection: A Counting Bound, a Calibration
+  Pitfall, and a Certified Label-Free Switch
 authors: Vishnu Bindu Balachandran
 year: 2026
 arxiv: '2607.21673'
 abstract: >-
-  Test-time adaptive out-of-distribution (OOD) detectors update a memory bank from the unlabelled
-  stream. We show this adaptation obeys a provable dynamical law. Modelling bank impurity as a
-  generalized Pólya urn, we prove almost-sure convergence to a mean-field equilibrium whose slope
-  acts as a reproduction number. Below one, impurity stays benign. Above one, the bank is fully
-  poisoned and the detector collapses. The measured admission kernel is affine ($R^2 \ge 0.996$)
-  with slope just below one in every encoder family (a protocol signature), so this detector class
-  is near-critical by design, and across 96 settings the predicted threshold matches the empirical
-  collapse, where ungated dictionaries lose up to $0.163$ AUROC. We then prove that a certified
-  admission gate, reading only a frozen reserve, severs the feedback loop and removes the
-  transition at every contamination rate, even adversarially, while controlling false positives
-  label-free. For the complementary static-calibration failure under drift we give CDC, which
-  restores nominal FPR label-free on all tested drift-affected cells. Finally we prove a two-world
-  impossibility theorem. Drift and contamination are indistinguishable without labels, forcing a
-  closed-form power ceiling our procedure approaches. Together these give a complete
-  possibility/impossibility characterization of label-free adaptive OOD detection.
+  Test-time adaptive out-of-distribution (OOD) detectors keep a dictionary of the test points
+  that look most OOD and score later points against it; when OOD inputs are rare, most of those
+  points are in-distribution (ID), and the detector poisons its own dictionary. We show that
+  this is forced by counting and needs no feedback loop: a dictionary of $Q$ stream points from
+  a stream with $n_1$ OOD points is at least a $1-n_1/Q$ fraction ID under every admission
+  rule; at 1% prevalence the queue of a published detector is 0.88 ID on 3,120 streams from 60
+  encoder and dataset combinations and 0.98 ID on ImageNet-1K. The damage is easy to mismeasure
+  and to misrepair: pooled AUROC mixes ranking loss with score-scale drift, and conformal
+  calibration fails when the calibrating reserve is visible to whatever writes to the
+  dictionary. We give Warden, a wrapper that decides before it updates, calibrates on a reserve
+  that nothing else reads, and uses the dictionary only when a label-free audit, an e-process,
+  certifies that it beats the frozen score; its false-positive rate is valid for every
+  reserve-oblivious adversary, and if the dictionary never gains, the switch is ever on with
+  probability at most 5%. We prove that this caution is the price of certification: on the
+  hardest instances with given disagreement rates, every label-free switch certified at level
+  $\delta$ must read of order $\log(1/\delta)/(\pi\Delta)^2$ reserve points to act on a gain
+  $\Delta$ per OOD point at prevalence $\pi$, and for gains in the range of its grid Warden
+  pays this price up to a constant factor. The always-on dictionary lowers AUROC by more than
+  0.01 on 43% of the streams, while Warden did so on 0 of 3,120 and kept 39% of the gain where
+  the dictionary helps; where it stayed off despite a gain, no certified switch with the same
+  reserve could have acted on 86% of the streams to which the bound applies.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2607.21673
+abstract_source: https://arxiv.org/abs/2607.21673v2
 labels:
-- applications
-- e-values
-- multiple testing
+  - applications
+  - e-values
+  - multiple testing
+  - e-processes
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2607.21673
+    url: https://arxiv.org/abs/2607.21673v2
     arxiv: '2607.21673'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-21'

@@ -1,0 +1,32 @@
+title: 'E-processes in a common filtration: a dependence structure for merging p-values'
+authors: Yury Tavyrikov, Jelle J. Goeman, Rianne de Heide
+year: 2026
+arxiv: '2612.26661'
+abstract: >-
+  For $K$ p-values under arbitrary dependence, the sharp correction for Simes' test is the
+  harmonic number $H_K\sim\log K$. We consider anytime-valid p-values obtained from the running
+  maxima of e-processes. When the processes are valid in a common filtration, the smallest
+  correction is asymptotic to $\log\log K$, with leading constant one. For two and three
+  hypotheses it equals $4/3$ and $3/2$, respectively. The upper bound follows from a potential
+  inequality in which the stopping weight assigned to each process may depend on the past of
+  all the others. A construction with test martingales gives the matching first-order lower
+  bound. The same correction is the sharp constant in a weak-type inequality for the
+  coordinatewise Doob maximal operator. Restricting Simes' test to the first $m$ ranks gives
+  exactly the correction for $m$ hypotheses. We apply these results to closed testing and to
+  the probability that the false discovery proportion of a step-up procedure ever exceeds a
+  given threshold.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.26661v1
+labels:
+  - theory
+  - e-processes
+  - multiple testing
+  - post-hoc inference
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.26661v1
+    arxiv: '2612.26661'
+first_date: '2026-12-16'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

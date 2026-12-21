@@ -1,27 +1,32 @@
-title: When May a Bandit Leave Its Anchor? E-Process-Authorized Thompson Sampling under Non-stationarity
+title: >-
+  When May a Bandit Leave Its Anchor? E-Process-Authorized Thompson Sampling under
+  Non-stationarity
 authors: Mayand Gulati, Kerong Wang, WeiChen Au
 year: 2026
 arxiv: '2610.03646'
 abstract: >-
-  Stationarity rewards memory, but after a change the same history can mislead. We ask when
-  forgetting should be permitted. E-process-authorized Thompson sampling (e-ATS) gives each arm
-  full-history and discounted Beta states. An anytime-valid e-process first authorizes the
-  discounted state, then a reversible relevance score controls its influence. Before
-  authorization, e-ATS exactly follows optimistic Thompson sampling (OTS). Under a Beta-Bernoulli
-  prior-predictive stationary model, e-ATS's probability of ever departing from OTS is at most the
-  chosen $α_E$, without fitted thresholds. Relative to e-ATS, removing authorization increased
-  mean normalized dynamic pseudo-regret by $38.4\%$ on the registered suite but reduced it by
-  $7.5\%$ on the literature-derived replay suite. Therefore, evidence controls when adaptation
-  begins, not whether it always helps.
+  We ask when a bandit should let discounted history influence its choices and introduce
+  e-process-authorized Thompson sampling (e-ATS). In e-ATS, each arm keeps two Beta states, one
+  giving all past rewards equal weight and the other discounting older rewards. The discounted
+  state has no influence until an e-process testing that arm for change reaches a threshold set
+  by an authorization level $\alpha_E$. After authorization, its influence grows with a
+  relevance score that tracks the equal-weight state's recent prediction errors and can fall
+  back toward zero. Before any authorization, e-ATS exactly follows optimistic Thompson
+  sampling (OTS). Under a Beta--Bernoulli prior-predictive stationary model, the probability of
+  ever departing from OTS is at most $\alpha_E$. At every fixed stationary Bernoulli instance,
+  we also bound finite-time departure and prove that e-ATS retains the Lai--Robbins asymptotic
+  regret constant for every $\alpha_E$. On simulated non-stationary runs of a registered suite
+  fixed before evaluation and a replay suite with 16 published baselines, e-ATS had lower mean
+  normalized dynamic pseudo-regret than OTS on each.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2610.03646
+abstract_source: https://arxiv.org/abs/2610.03646v2
 labels:
-- applications
-- e-processes
+  - applications
+  - e-processes
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2610.03646
+    url: https://arxiv.org/abs/2610.03646v2
     arxiv: '2610.03646'
 database_added: '2026-10-20'
-database_updated: '2026-10-20'
+database_updated: '2026-12-21'

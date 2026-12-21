@@ -1,0 +1,40 @@
+title: >-
+  Finite-Sample Position Protection Levels for Passive Dipole Localization Using a Seabed
+  Electric-Field Array
+authors: Minao Jiang, Yifan Diao, Weikang Jiang
+year: 2026
+arxiv: '2612.25763'
+abstract: >-
+  Passive seabed electric-field arrays localize moving vessels from low-frequency signatures,
+  and each report can trigger an alert. At long range, weak signals create competing likelihood
+  lobes. Distinct tracks then produce nearly identical voltages. Conventional estimates can
+  fall kilometers from the source with a small Fisher ellipse. A finite-sample position
+  protection level is constructed around the variable-projection estimate. Observation windows
+  are split in half. Fitting on each half tests candidate tracks on the other. The resulting
+  profile-likelihood e-value eliminates the unknown complex dipole moment. Unrejected tracks
+  form a global confidence set, and its enclosing radius defines the protection level. Any
+  plausible distant peak stretches this radius past the alert limit, withholding unreliable
+  reports. Such withholding lowers availability. Track distinguishability factors into signal
+  energy and waveform decorrelation, yielding an algorithm-independent availability ceiling.
+  This distinguishability sums across stations, exposing an intrinsic blind zone far from both
+  arms of any L-shaped array. At intermediate range, cross-fitting requires a predictable
+  signal-energy margin. Near the array, strong signals yield full nominal availability. Under
+  mismatch, state-shift errors silently bias near-array estimates without raising residuals.
+  Declared-tolerance unions and dominating-covariance whitening restore finite-sample
+  guarantees, and a guarded block split mitigates temporal correlation. Monte Carlo simulations
+  yield zero misleading outputs for the proposed bound under nominal and tolerated conditions.
+  Fisher-ellipse and likelihood-ratio bounds fail frequently. Near-array availability reaches
+  the theoretical ceiling, and the intermediate-range energy gap matches the predicted margin.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2612.25763v1
+labels:
+  - applications
+  - e-values
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2612.25763v1
+    arxiv: '2612.25763'
+first_date: '2026-12-16'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'

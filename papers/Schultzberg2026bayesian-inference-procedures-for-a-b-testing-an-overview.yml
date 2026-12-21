@@ -1,0 +1,35 @@
+title: 'Bayesian Inference Procedures for A/B Testing: An Overview'
+authors: Mårten Schultzberg, Mattias Frånberg
+year: 2026
+arxiv: '2608.12949'
+abstract: >-
+  Bayesian inference for A/B testing consists of a family of configurations with fundamentally
+  different statistical properties, yet no systematic overview exists. This paper organizes
+  these configurations into a three-tier hierarchy: posterior coherence with no error control,
+  bounded false positive rates via Bayes factor stopping, and metric-level FDR calibration with
+  calibrated shrinkage via empirical Bayes. We show that, under a two-point model and mild
+  regularity conditions, BF stopping is optimal when the terminal costs are affine in the
+  posterior model probability, which covers several cost functions discussed in the A/B testing
+  literature, and that for this class the choice between a decision-theoretic and a frequentist
+  formulation is largely a choice of parameterization. The empirical Bayes prior is the only
+  path to Tier 3, but its guarantees depend on how well the prior represents the program's
+  actual effect-size distribution. Winner-selected corpora, pooled programs, and heterogeneous
+  metrics can each prevent calibration regardless of corpus size. Simulations compare Bayesian
+  configurations against group sequential and always-valid frequentist alternatives on FPR,
+  power, estimation accuracy, and expected loss under varying observation costs, and show that
+  how expected-loss stopping compares with BF stopping depends strongly on its loss tolerance.
+abstract_status: source_abstract
+abstract_source: https://arxiv.org/abs/2608.12949v2
+labels:
+  - methodology
+  - philosophy
+  - e-processes
+  - multiple testing
+publications:
+  - name: arXiv
+    year: 2026
+    url: https://arxiv.org/abs/2608.12949v2
+    arxiv: '2608.12949'
+first_date: '2026-08-13'
+database_added: '2026-12-21'
+database_updated: '2026-12-21'
