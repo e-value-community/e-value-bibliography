@@ -18,7 +18,7 @@ abstract: >-
   judge-corrected estimates needs fewer draws than SOLD. In simulations and on the EVOUNA
   and MMLU-Pro datasets, SOLD needed fewer labels than the other methods.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2611.29416v1
+abstract_source: "https://arxiv.org/abs/2611.29416v2"
 labels:
   - methodology
   - applications
@@ -27,8 +27,8 @@ labels:
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2611.29416v1
+    url: https://arxiv.org/abs/2611.29416v2
     arxiv: '2611.29416'
 first_date: '2026-11-22'
 database_added: '2026-11-27'
-database_updated: '2026-11-27'
+database_updated: "2026-12-27"

@@ -3,30 +3,34 @@ authors: Mehrdad Pournaderi
 year: 2026
 arxiv: '2609.37477'
 abstract: >-
-  We test whether a multivariate vector X conforms to a specified distribution F, as in copula
-  modelling and density forecasting. The Rosenblatt transform reduces this to testing
-  uniformity, but its arbitrary coordinate ordering affects power under dependence. We study
-  order randomization: transforming under many random orderings and merging evidence with
-  dependence-robust rules. Reordering only redistributes the Mahalanobis signal energy, so one
-  ordering is a lucky or unlucky draw, and pooling raises calibrated power. We compare against
-  two order-invariant baselines, the chi-squared energy test and the symmetric-root test. With
-  F known, the e-value average over orderings is at least as powerful as the symmetric-root
-  test in every setting we ran, and as the chi-squared test on concentrated and fully diffuse
-  departures. With Gaussian mean and covariance estimated, the classical conditional
-  probability integral transform keeps each ordering's p-values exact and e-values valid, a
-  parametric bootstrap calibrates the pooled tests, and the comparisons hold except for
-  deficits of at most 0.02 against the symmetric-root test on single-coordinate departures.
-  Validating a Gaussian risk model for nine currencies, the test flags Brexit, COVID and other
-  episodes; it extends to any null with computable, simulable conditionals.
+  We consider testing whether a single multivariate observation conforms to a given
+  distribution. The Rosenblatt transformation reduces this problem to a test of uniformity,
+  but it requires an ordering of the coordinates, and under dependence the power depends on
+  this arbitrary choice. In this paper, we study tests that apply the transformation under
+  several random orderings and pool the resulting evidence by merging rules for p-values and
+  e-values that are valid under arbitrary dependence. For a fully specified null, the pooled
+  tests are valid for any number of orderings. For a Gaussian null with mean and covariance
+  estimated from a reference sample, the observation enters every statistic through a pivot
+  independent of the pooled scatter matrix. This recovers the classical conditional
+  probability integral transform under every ordering, gives valid e-values under estimation,
+  and leads to a conditional Monte Carlo calibration with exact level in finite samples.
+  Moreover, the e-value averaged over all orderings can be computed without sampling, from the
+  $n 2^{n-1}$ distinct conditional scores. In simulations with equicorrelated Gaussian nulls,
+  the averaged e-value is more powerful than a single random ordering when the coordinates are
+  correlated. Compared with the chi-square test and a test based on the symmetric square root
+  of the covariance, it is competitive for concentrated mean shifts and for diffuse mean
+  shifts under moderate or strong correlation, whereas the chi-square test is more powerful
+  for diffuse shifts under weak correlation and for departures in the scales. Finally, we
+  apply the tests to daily returns of nine exchange rates.
 abstract_status: source_abstract
-abstract_source: https://arxiv.org/abs/2609.37477v2
+abstract_source: "https://arxiv.org/abs/2609.37477v3"
 labels:
   - methodology
   - e-values
 publications:
   - name: arXiv
     year: 2026
-    url: https://arxiv.org/abs/2609.37477v2
+    url: https://arxiv.org/abs/2609.37477v3
     arxiv: '2609.37477'
 database_added: '2026-10-20'
-database_updated: '2026-11-10'
+database_updated: "2026-12-27"
